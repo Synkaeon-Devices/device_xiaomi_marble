@@ -7,7 +7,5 @@
     <!-- Do not translate. Default access point SSID used for tethering -->
     <string name="wifi_tether_configure_ssid_default" translatable="false">POCO F5</string>
 
-    <bool name="config_wifiBridgedSoftApSupported">true</bool>
-    <bool name="config_wifiStaWithBridgedSoftApConcurrencySupported">true</bool>
     <bool name="config_wifiMultiStaMultiInternetConcurrencyEnabled">true</bool>
 </resources>
