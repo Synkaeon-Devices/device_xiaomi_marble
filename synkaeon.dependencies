@@ -2,37 +2,37 @@
   {
     "repository": "device_xiaomi_sm8450-common",
     "target_path": "device/xiaomi/sm8450-common",
-    "branch": "cnb-q2"
+    "branch": "cnb"
   },
   {
     "repository": "vendor_xiaomi_sm8450-common",
     "target_path": "vendor/xiaomi/sm8450-common",
-    "branch": "cnb-q2"
+    "branch": "cnb"
   },
   {
     "repository": "vendor_xiaomi_marble",
     "target_path": "vendor/xiaomi/marble",
-    "branch": "cnb-q2"
+    "branch": "cnb"
   },
   {
     "repository": "hardware_xiaomi",
     "target_path": "hardware/xiaomi",
-    "branch": "cnb-q2"
+    "branch": "cnb"
   },
   {
     "repository": "hardware_dolby",
     "target_path": "hardware/dolby",
-    "branch": "cnb-q2"
+    "branch": "cnb"
   },
   {
     "repository": "device_xiaomi_miuicamera-marble",
     "target_path": "device/xiaomi/miuicamera-marble",
-    "branch": "cnb-q2"
+    "branch": "cnb"
   },
   {
     "repository": "vendor_xiaomi_miuicamera-marble",
     "target_path": "vendor/xiaomi/miuicamera-marble",
-    "branch": "cnb-q2"
+    "branch": "cnb"
   },
   {
     "repository": "kernel_xiaomi_sm8450",
