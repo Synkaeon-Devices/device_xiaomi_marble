@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Synkaeon
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Record the screen at the refresh rate of the display -->
+    <bool name="config_screenRecorderHighRefreshRate">true</bool>
+    <!-- Used when that is turned off in the screen recorder -->
+    <integer name="config_screenRecorderMaxFramerate">60</integer>
+    <string name="config_screenRecorderAVCProfileLevel" translatable="false">5.2</string>
+</resources>
